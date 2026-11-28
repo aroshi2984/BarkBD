@@ -1,0 +1,2 @@
+device_model,device_brand,device_name,soc_manufacturer,soc_model,board_platform,hardware,android_version,android_sdk,abi,cpu_cores,cpu_max_freq_MHz,cpu_big_core_freq_MHz,ram_total_GB,benchmarked_at,host_os,taskset_mask,taskset_cores,total_runs,failed_runs,num_runs_per_measurement,warmup_runs,repeats
+RMX3853,realme,RMX3853IN,QTI,SM7675,pineapple,qcom,16,36,arm64-v8a,8,1901;1901;1901;2611;2611;2611;2611;2803,2803,11.03,2026-08-12 17:34:54,Windows-11-10.0.26200-SP0,f8,5,63,0,100,20,3

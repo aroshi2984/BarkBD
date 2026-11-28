@@ -1,0 +1,33 @@
+{
+  "variant": "without_stage_2",
+  "description": "Stage 2 removed (inception48 + attn + resblock96)",
+  "config_hash": "ef713329c4df4ebb",
+  "stages_to_include": [
+    1,
+    3,
+    4
+  ],
+  "training_config": {
+    "seed": 42,
+    "image_size": 224,
+    "batch_size": 32,
+    "epochs": 100,
+    "warmup_epochs": 5,
+    "optimizer": "Adam",
+    "base_lr": 0.001,
+    "min_lr": 1e-06,
+    "lr_schedule": "warmup+cosine",
+    "loss": "categorical_crossentropy",
+    "label_smoothing": 0.05,
+    "mixup_cutmix": true,
+    "metrics": [
+      "accuracy"
+    ],
+    "early_stopping_enabled": true,
+    "early_stopping_monitor": "val_accuracy",
+    "early_stopping_patience": 40,
+    "early_stopping_start_from_epoch": 60,
+    "input_pipeline": "bark5-parity: cache after batching (frozen batches)",
+    "model_selection_for_test": "best_val_accuracy"
+  }
+}

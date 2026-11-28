@@ -1,0 +1,5 @@
+model,params,best_epoch,best_val_acc,test_acc,precision,recall,f1,train_time_min
+mobilenetv4_hybrid_medium,9819268,79,99.3,98.93,98.94,98.93,98.93,130.77
+mobilevitv2_100,4399101,55,97.71,97.25,97.5,97.25,97.29,154.25
+mobilenetv4_conv_small,2518644,28,96.49,96.88,97.09,96.88,96.92,51.19
+mobilevit_s,4950452,57,95.88,95.58,96.22,95.58,95.46,202.58

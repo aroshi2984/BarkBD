@@ -1,0 +1,30 @@
+{
+  "variant": "without_stage_4",
+  "description": "Stage 4 removed (inception192 + attn)",
+  "status": "completed",
+  "config_hash": "45f41198e1249eb9",
+  "stages_to_include": [
+    1,
+    2,
+    3
+  ],
+  "completed_utc": "2026-08-12T17:15:52.227860+00:00",
+  "elapsed_seconds": 18400.840568796997,
+  "epochs_completed": 100,
+  "planned_epochs": 100,
+  "ran_full_schedule": true,
+  "parameter_count": 1043769,
+  "trainable_parameter_count": 1038145,
+  "best_val_accuracy": 0.9391955137252808,
+  "best_val_accuracy_epoch": 91,
+  "best_val_loss": 0.6149237155914307,
+  "test_loss": 0.6176342964172363,
+  "test_accuracy": 0.936714768409729,
+  "weighted_precision": 0.9440891937717037,
+  "weighted_recall": 0.9367147510469986,
+  "weighted_f1": 0.937640637846906,
+  "macro_precision": 0.9373234147915308,
+  "macro_recall": 0.9364010240096224,
+  "macro_f1": 0.9329313477335697,
+  "num_test_samples": 2149
+}

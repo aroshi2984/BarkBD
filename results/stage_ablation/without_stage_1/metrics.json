@@ -1,0 +1,30 @@
+{
+  "variant": "without_stage_1",
+  "description": "Stage 1 removed (inception24 + attn + resblock48 + colour path)",
+  "status": "completed",
+  "config_hash": "4d77eaaf8f9c5366",
+  "stages_to_include": [
+    2,
+    3,
+    4
+  ],
+  "completed_utc": "2026-08-12T18:16:24.529223+00:00",
+  "elapsed_seconds": 22253.164060425,
+  "epochs_completed": 100,
+  "planned_epochs": 100,
+  "ran_full_schedule": true,
+  "parameter_count": 2674569,
+  "trainable_parameter_count": 2666185,
+  "best_val_accuracy": 0.9667913913726807,
+  "best_val_accuracy_epoch": 90,
+  "best_val_loss": 0.5869773626327515,
+  "test_loss": 0.5825372934341431,
+  "test_accuracy": 0.9655653834342957,
+  "weighted_precision": 0.9665918748660529,
+  "weighted_recall": 0.965565379246161,
+  "weighted_f1": 0.9655121270869352,
+  "macro_precision": 0.9650733979822338,
+  "macro_recall": 0.9662602476599227,
+  "macro_f1": 0.9650238665342126,
+  "num_test_samples": 2149
+}

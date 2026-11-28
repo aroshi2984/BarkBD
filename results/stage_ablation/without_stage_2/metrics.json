@@ -1,0 +1,30 @@
+{
+  "variant": "without_stage_2",
+  "description": "Stage 2 removed (inception48 + attn + resblock96)",
+  "status": "completed",
+  "config_hash": "ef713329c4df4ebb",
+  "stages_to_include": [
+    1,
+    3,
+    4
+  ],
+  "completed_utc": "2026-08-12T17:58:43.053199+00:00",
+  "elapsed_seconds": 21068.999161783,
+  "epochs_completed": 100,
+  "planned_epochs": 100,
+  "ran_full_schedule": true,
+  "parameter_count": 2715909,
+  "trainable_parameter_count": 2708029,
+  "best_val_accuracy": 0.9611786603927612,
+  "best_val_accuracy_epoch": 97,
+  "best_val_loss": 0.5904033780097961,
+  "test_loss": 0.5980444550514221,
+  "test_accuracy": 0.9525360465049744,
+  "weighted_precision": 0.9555530537495885,
+  "weighted_recall": 0.952536063285249,
+  "weighted_f1": 0.9526632448255294,
+  "macro_precision": 0.9504599779071852,
+  "macro_recall": 0.9539807663071004,
+  "macro_f1": 0.9502523233826317,
+  "num_test_samples": 2149
+}

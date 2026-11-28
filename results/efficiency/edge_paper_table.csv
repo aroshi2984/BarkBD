@@ -1,0 +1,4 @@
+model_variant,size_MB,cpu_1thread_ms,cpu_1thread_std_ms,cpu_2thread_ms,cpu_2thread_std_ms,cpu_4thread_ms,cpu_4thread_std_ms,gpu_delegate_ms,gpu_delegate_std_ms,nnapi_ms,nnapi_std_ms,headline_config,headline_latency_ms,headline_fps,peak_mem_MB,init_ms
+Bark_Model_dynamic.tflite,3.12147,7.428,0.142,5.911,0.215,27.057,29.918,19.671,1.227,7.385,0.06,xnnpack_4t,27.057,36.96,22.11,12.91
+Bark_Model_fp32.tflite,11.872,21.422,0.198,15.338,0.39,80.995,49.683,24.892,0.317,21.34,0.094,xnnpack_4t,80.995,12.35,38.3,22.41
+Bark_Model_int8_full.tflite,3.18618,6.7,0.106,5.714,0.137,37.262,45.163,18.711,0.941,7.006,0.198,xnnpack_4t,37.262,26.84,17.29,12.62

@@ -1,0 +1,13 @@
+true\pred,alder,beech,birch,chestnut,ginkgo biloba,hornbeam,horse chestnut,linden,oak,oriental plane,pine,spruce
+alder,4,0,0,0,0,0,0,0,0,0,0,0
+beech,0,0,0,0,0,3,0,0,0,0,0,0
+birch,1,0,3,0,0,0,0,0,0,0,0,0
+chestnut,0,0,0,3,0,0,0,0,0,0,0,1
+ginkgo biloba,0,0,0,0,3,0,0,0,0,0,0,0
+hornbeam,0,0,0,0,0,3,0,0,0,0,0,0
+horse chestnut,1,0,0,0,0,0,3,0,0,0,0,0
+linden,1,0,0,0,0,0,0,2,0,0,0,0
+oak,0,0,0,0,0,0,0,0,3,0,0,0
+oriental plane,1,0,0,0,1,0,0,0,1,1,0,0
+pine,0,0,0,1,0,0,0,0,1,0,1,0
+spruce,0,0,0,0,1,0,0,0,0,0,0,4

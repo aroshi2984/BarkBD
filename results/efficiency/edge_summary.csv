@@ -1,0 +1,22 @@
+model,config,backend,threads,repeats,runs_per_repeat,latency_mean_ms,latency_std_across_repeats_ms,latency_within_run_std_ms,latency_min_ms,latency_max_ms,throughput_img_per_s,init_ms,first_inference_ms,peak_mem_MB,model_size_MB,delegate_applied,latency_mean_pm_std
+Bark_Model_dynamic.tflite,cpu_ref_1t,CPU (reference kernels),1,3,100,11.016,0.111,1.108,9.866,17.913,90.78,3.01,13.17,11.74,3.12147,,11.02 ± 0.11
+Bark_Model_dynamic.tflite,cpu_ref_4t,CPU (reference kernels),4,3,100,11.346,0.49,1.121,10.31,18.477,88.14,2.51,12.36,12.44,3.12147,,11.35 ± 0.49
+Bark_Model_dynamic.tflite,gpu,GPU delegate,,3,100,19.671,1.227,2.194,9.804,24.137,50.84,752.54,30.62,52.0,3.12147,XNNPACK,19.67 ± 1.23
+Bark_Model_dynamic.tflite,nnapi,NNAPI,,3,135,7.385,0.06,1.206,6.789,13.77,135.4,13.82,8.8,22.22,3.12147,XNNPACK,7.38 ± 0.06
+Bark_Model_dynamic.tflite,xnnpack_1t,CPU + XNNPACK,1,3,137,7.428,0.142,1.092,6.346,13.488,134.63,10.41,8.67,22.41,3.12147,XNNPACK,7.43 ± 0.14
+Bark_Model_dynamic.tflite,xnnpack_2t,CPU + XNNPACK,2,3,178,5.911,0.215,0.204,5.31,7.408,169.19,10.99,7.21,22.26,3.12147,XNNPACK,5.91 ± 0.21
+Bark_Model_dynamic.tflite,xnnpack_4t,CPU + XNNPACK,4,3,154,27.057,29.918,18.791,4.673,127.201,36.96,12.91,81.07,22.11,3.12147,XNNPACK,27.06 ± 29.92
+Bark_Model_fp32.tflite,cpu_ref_1t,CPU (reference kernels),1,3,100,25.43,0.215,2.44,23.862,46.008,39.32,2.3,28.16,20.82,11.872,,25.43 ± 0.21
+Bark_Model_fp32.tflite,cpu_ref_4t,CPU (reference kernels),4,3,100,40.822,6.285,7.098,28.631,73.099,24.5,2.61,51.12,32.59,11.872,,40.82 ± 6.29
+Bark_Model_fp32.tflite,gpu,GPU delegate,,3,100,24.892,0.317,1.774,21.706,32.781,40.17,814.03,57.78,68.46,11.872,XNNPACK,24.89 ± 0.32
+Bark_Model_fp32.tflite,nnapi,NNAPI,,3,100,21.34,0.094,2.089,20.193,37.617,46.86,22.68,22.74,38.44,11.872,XNNPACK,21.34 ± 0.09
+Bark_Model_fp32.tflite,xnnpack_1t,CPU + XNNPACK,1,3,100,21.422,0.198,2.374,20.132,38.699,46.68,19.0,21.43,38.48,11.872,XNNPACK,21.42 ± 0.20
+Bark_Model_fp32.tflite,xnnpack_2t,CPU + XNNPACK,2,3,100,15.338,0.39,1.647,14.245,27.533,65.2,20.71,18.4,38.58,11.872,XNNPACK,15.34 ± 0.39
+Bark_Model_fp32.tflite,xnnpack_4t,CPU + XNNPACK,4,3,100,80.995,49.683,4.501,9.4,157.637,12.35,22.41,115.82,38.3,11.872,XNNPACK,81.00 ± 49.68
+Bark_Model_int8_full.tflite,cpu_ref_1t,CPU (reference kernels),1,3,100,29.091,0.023,0.415,28.861,32.416,34.37,2.43,30.04,7.38,3.18618,,29.09 ± 0.02
+Bark_Model_int8_full.tflite,cpu_ref_4t,CPU (reference kernels),4,3,100,110.509,40.587,27.685,22.379,156.947,9.05,2.28,112.06,7.82,3.18618,,110.51 ± 40.59
+Bark_Model_int8_full.tflite,gpu,GPU delegate,,3,100,18.711,0.941,2.094,8.554,22.153,53.45,1041.81,32.95,49.86,3.18618,XNNPACK,18.71 ± 0.94
+Bark_Model_int8_full.tflite,nnapi,NNAPI,,3,140,7.006,0.198,1.02,6.376,12.499,142.73,11.77,7.15,17.65,3.18618,XNNPACK,7.01 ± 0.20
+Bark_Model_int8_full.tflite,xnnpack_1t,CPU + XNNPACK,1,3,150,6.7,0.106,0.572,6.317,11.587,149.25,12.54,9.6,17.62,3.18618,XNNPACK,6.70 ± 0.11
+Bark_Model_int8_full.tflite,xnnpack_2t,CPU + XNNPACK,2,3,169,5.714,0.137,0.241,5.409,8.367,175.0,10.02,6.16,17.62,3.18618,XNNPACK,5.71 ± 0.14
+Bark_Model_int8_full.tflite,xnnpack_4t,CPU + XNNPACK,4,3,100,37.262,45.163,3.413,4.03,124.382,26.84,12.62,65.47,17.29,3.18618,XNNPACK,37.26 ± 45.16

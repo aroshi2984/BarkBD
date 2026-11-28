@@ -1,0 +1,4 @@
+reference,variant,ref_only_correct_b,variant_only_correct_c,discordant_n,net_images,p_value,significant_p<0.05
+without_stage_1,without_stage_4,81,19,100,-62,2.7027625220487884e-10,True
+without_stage_1,without_stage_3,55,22,77,-33,0.00021680385841747662,True
+without_stage_1,without_stage_2,44,16,60,-28,0.00039404324272610154,True

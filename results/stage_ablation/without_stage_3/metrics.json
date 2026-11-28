@@ -1,0 +1,30 @@
+{
+  "variant": "without_stage_3",
+  "description": "Stage 3 removed (colour fuse + inception96 + attn + resblock192)",
+  "status": "completed",
+  "config_hash": "39407304d245f0e6",
+  "stages_to_include": [
+    1,
+    2,
+    4
+  ],
+  "completed_utc": "2026-08-12T17:08:52.986635+00:00",
+  "elapsed_seconds": 18031.506120599002,
+  "epochs_completed": 100,
+  "planned_epochs": 100,
+  "ran_full_schedule": true,
+  "parameter_count": 1851729,
+  "trainable_parameter_count": 1845241,
+  "best_val_accuracy": 0.9485500454902649,
+  "best_val_accuracy_epoch": 90,
+  "best_val_loss": 0.5765601396560669,
+  "test_loss": 0.580510139465332,
+  "test_accuracy": 0.950209379196167,
+  "weighted_precision": 0.9532797338274556,
+  "weighted_recall": 0.9502093997208003,
+  "weighted_f1": 0.9503524070609987,
+  "macro_precision": 0.948635519397753,
+  "macro_recall": 0.9502242363621998,
+  "macro_f1": 0.9475679056332116,
+  "num_test_samples": 2149
+}
